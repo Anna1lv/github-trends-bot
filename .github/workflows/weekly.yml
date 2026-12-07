@@ -29,5 +29,4 @@ jobs:
           EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
           SENHA_APP: ${{ secrets.SENHA_APP }}
           EMAIL_DESTINATARIO: ${{ secrets.EMAIL_DESTINATARIO }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python main.py
